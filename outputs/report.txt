@@ -1,0 +1,5 @@
+Average temperature over dataset: 65.30°C
+Maximum recorded temperature: 119.85°C
+Average rainfall: 3.97
+Total anomalies detected: 8
+Predicted average future temperature: 104.95°C
